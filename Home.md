@@ -32,4 +32,18 @@ Welcome to the BananaKing-Repo wiki!
 ### Youtube Link 
 [BananaKing Final Project Presentation](https://www.youtube.com/watch?v=ND5OZqxJ-kg&t=135s&fbclid=IwAR1nLOgZ96vfbbvXCaRl0opI7fWqsUkWRe0fTUqNl725RvZXd6DTc_QqK2U)
 
+### Reference
+1. MkYong(January 19, 2010) Java Properties File Example
+https://www.mkyong.com/java/java-properties-file-examples/
 
+2. Andre Newman,Tony Trinh(2015) Logging, The Ultimate Guide 
+https://www.loggly.com/ultimate-guide/java-logging-basics/?fbclid=IwAR2JU8hxyn2m2ooVyUKbIXTgrdwl6nHZzTWrmJH8ibvUjzVac5Ej3kLVAT8
+
+3. Shane Lee(May 20, 2018) How to Web Scrape Stock Data with Java using the JSoup Library
+https://www.youtube.com/watch?v=tI1qGwhn_bs&t=1062s&fbclid=IwAR3-6SoZ6a57qiwIM105USp-fXa4U5skyfflWLUphOZAVpe8pU_vGm4baOI
+
+4. JSoup Java HTML Parser » 1.8.3 (Jsoup Dependency)
+https://mvnrepository.com/artifact/org.jsoup/jsoup/1.8.3?fbclid=IwAR2xFtnq-zOJw_0w4ZO6s03rC-7Zy7MBX9Qaf09fruIUx9Z7M2OkFM4CfC0
+
+5. Oracle Javadoc 
+https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html
