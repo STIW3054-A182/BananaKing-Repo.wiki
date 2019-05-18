@@ -29,4 +29,7 @@ Welcome to the BananaKing-Repo wiki!
 ### UML Class Diagram
 ![bananaking](https://user-images.githubusercontent.com/37323892/57968320-26d69680-799b-11e9-9cdb-a18ce63ffcc1.jpg)
 
+### Youtube Link 
+[BananaKing Final Project Presentation](https://www.youtube.com/watch?v=ND5OZqxJ-kg&t=135s&fbclid=IwAR1nLOgZ96vfbbvXCaRl0opI7fWqsUkWRe0fTUqNl725RvZXd6DTc_QqK2U)
+
 
