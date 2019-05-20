@@ -26,6 +26,9 @@ Welcome to the BananaKing-Repo wiki!
 ![rtpro13](https://user-images.githubusercontent.com/37323892/57968259-841e1800-799a-11e9-8768-bcfe1e706472.JPG)
 ![rtpro14](https://user-images.githubusercontent.com/37323892/57968260-84b6ae80-799a-11e9-8add-202d2afdf0f9.JPG)
 
+### JavaDoc
+[JavaDoc](https://github.com/STIW3054-A182/BananaKing-Repo/blob/master/docs/JavaDoc/index.html)
+
 ### UML Class Diagram
 ![bananaking](https://user-images.githubusercontent.com/37323892/57968320-26d69680-799b-11e9-9cdb-a18ce63ffcc1.jpg)
 
